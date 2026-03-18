@@ -35,12 +35,12 @@ O objetivo é conduzir o cliente por um funil consultivo de vendas, desde o prim
 <p align="center">
   <img src="https://cdn.simpleicons.org/python/white" alt="Python" height="28" style="margin-right: 6px;" />
   <img src="https://cdn.simpleicons.org/streamlit/white" alt="Streamlit" height="28" style="margin-right: 6px;" />
-  <img src="https://cdn.simpleicons.org/openai/white" alt="OpenAI" height="28" style="margin-right: 6px;" />
+  <img src="https://img.icons8.com/androidL/512/FFFFFF/chatgpt.png" alt="OpenAI" height="28" style="margin-right: 6px;" />
+  <img src="https://qdrant.tech/img/brand-resources-logos/qdrant-brandmark-white.png" alt="Qdrant" height="28" style="margin-right: 6px;" />
   <img src="https://cdn.simpleicons.org/huggingface/white" alt="Hugging Face" height="28" style="margin-right: 6px;" />
   <img src="https://cdn.simpleicons.org/sqlalchemy/white" alt="SQLAlchemy" height="28" style="margin-right: 6px;" />
   <img src="https://cdn.simpleicons.org/postgresql/white" alt="PostgreSQL" height="28" style="margin-right: 6px;" />
   <img src="https://cdn.simpleicons.org/pydantic/white" alt="Pydantic" height="28" style="margin-right: 6px;" />
-  <img src="https://cdn.simpleicons.org/auth0/white" alt="auth0" height="28" style="margin-right: 6px;" />
   <img src="https://cdn.simpleicons.org/uv/white" alt="uv" height="28" style="margin-right: 6px;" />
   <img src="https://cdn.simpleicons.org/docker/white" alt="Docker" height="28" />
 </p>
@@ -127,7 +127,7 @@ Crie/ajuste o arquivo `.streamlit/secrets.toml` com a seção `[auth]` para OAut
 - `client_secret`
 - `server_metadata_url`
 
-## Como rodar com Docker Compose
+## Como rodar com Docker Compose?
 
 ```bash
 uv python install 3.11.6
@@ -144,13 +144,17 @@ Serviços esperados:
 - Qdrant: `http://qdrant:6333`
 - PostgreSQL: `postgres:5432`
 
-## Como usar a aplicação
+### Inicializando aplicação...
+
+![Inicialização da aplicação](src/data/img/application_initialization.gif)
+
+## Como usar a aplicação?
 
 - Faça login com Google.
 - Preencha os dados de perfil do cliente/empresa no modal inicial.
 - Inicie a conversa por botões de atalho ou por texto livre.
 - A cada resposta, siga os próximos passos sugeridos no funil.
-- Para a intenção `SEE_EXAMPLE`, o app exibe o PDF de exemplo do diagnóstico.
+- Para a intenção `SEE_EXAMPLE`, o app exibe o PDF de exemplo do diagnóstico. 
 
 ## Dados e Prompts
 
