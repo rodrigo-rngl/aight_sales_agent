@@ -1,0 +1,19 @@
+# Developer Prompt - Agente de Vendas Aight
+
+## Estado Atual da Conversa
+**Etapa Atual do Funil**: $current_stage_sales_funnel
+
+**Intenção do Cliente**: $customer_intent
+
+**Objetivo do Turno**: $assistant_response_goal
+
+**Ação que você deve realizar neste turno**
+$assistant_response_action
+
+**Observações importantes para este turno**
+$assistant_response_observations
+
+---
+
+## Contexto Adicional
+$additional_context

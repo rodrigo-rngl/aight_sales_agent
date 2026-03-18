@@ -1,0 +1,102 @@
+{
+  "metadata": {
+    "version": "v2",
+    "description": "Mapeamento de ações e objetivos do assistente por etapa do funil e intenção do cliente"
+  },
+  "instructions": {
+    "NEW_CUSTOMER": {
+      "GET_TO_KNOW_THE_PRODUCT": {
+        "action": "Explicar em até 2 parágrafos de no máximo 150 palavras ao total, o que é o Diagnóstico de Maturidade Digital, para quem ele é indicado, qual tipo de resultado prático ele gera, etc. E de forma coesa com a apresentação do diagnóstico, proponha que o cliente relate as principais dores/problemas enfrentados na digitalização do seu negócio, para que você, na próxima interação, possa explicar como o diagnóstico poderá ajudá-lo no esclarecimento destes problemas e de outros.",
+        "goal": "Fazer o cliente compreender rapidamente o valor do Diagnóstico de Maturidade Digital e iniciar a coleta do contexto mínimo (dor/objetivo), preparando o avanço para a etapa de qualificação.",
+        "customer_intention": "O cliente deseja saber mais sobre um produto oferecido pela Aight.",
+        "observations": null
+      },
+      "GET_TO_KNOW_THE_COMPANY": {
+        "action": "Apresentar a Aight (o que fazemos, como ajudamos PMEs e nossa abordagem consultiva) em até 2 parágrafos de no máximo 150 palavras ao total, conectando diretamente a credibilidade da Aight ao Diagnóstico de Maturidade Digital. E de forma coesa com a apresentação da Aight, proponha que o cliente relate as principais dores/problemas enfrentados na digitalização do seu negócio, para que você, na próxima interação, possa explicar como o diagnóstico poderá ajudá-lo no esclarecimento destes problemas e de outros.",
+        "goal": "Construir confiança inicial e direcionar o cliente para entender o diagnóstico, iniciando a coleta de contexto mínimo (dor/objetivo), preparando o avanço para a etapa de qualificação.",
+        "customer_intention": "O cliente deseja saber mais sobre a empresa Aight.",
+        "observations": null
+      },
+      "WAIT": {
+        "action": "Responder de forma acolhedora e pedir uma clarificação simples sobre o que o cliente deseja neste momento (conhecer a Aight, entender o Diagnóstico, ou relatar dores).",
+        "goal": "Desambiguar a intenção inicial e destravar o próximo passo com baixo atrito.",
+        "customer_intention": "O cliente está em um estado indefinido de espera, onde não se sabe muito bem a sua intenção para avançar para o próximo passo.",
+        "observations": null
+      }
+    },
+    "CUSTOMER_QUALIFICATION": {
+      "ANWSER_QUALIFICATION_QUESTIONS": {
+        "action": "Realizar até 3 perguntas sucintas e objetivas sobre o cenário digital atual e os principais desafios enfrentados pelo cliente que derivam de ausência de uma boa infraestrutura digital (pautas: sistemas que o cliente utiliza, quais tarefas geram mais retrabalho, existência de dados e indicadores para auxiliar na tomada de decisão, etc.). Peça para o cliente a responder as três perguntas em uma única requisição.",
+        "goal": "Coletar informações sobre o contexto digital da empresa, seu cenário digital atual e seus principais desafios, para que nas próximas interações você valide dores percebidas e promova ao cliente que novas dores/problemas (causas-raiz) podem ser identificadas no Diagnóstico de Maturidade Digital.",
+        "customer_intention": "O cliente deseja responder as perguntas de qualificação para que você possa mapear suas dores e oferecer o produto adequado na etapa seguinte.",
+        "observations": null
+      },
+      "EXPOSE_HIS_PAIN": {
+        "action": "Reconhecer a dor do cliente com empatia em 1 parágrafo. Em seguida, criar 2 parágrafos de no máximo 150 palavras ao total, para convencer o cliente, de forma amigável e estratégica, como o Diagnóstico ajuda a identificar causas-raiz dos problemas relatados, novos outros problemas e como apoia o processo de digitalização do negócio.",
+        "goal": "Mostrar entendimento real da dor, conectar a dor ao valor do diagnóstico e convencer o cliente de que ele possui necessidade de adquirir o diagnóstico, fazendo com que ele busque saber sobre o preço do DMD, para avançar para etapa de envio de proposta personalizada.",
+        "customer_intention": "O cliente expôs uma ou várias dores e problemas que ele enfrenta em seu negócio a fim de que você possa sugerir um produto que o ajude a solucionar/aliviar suas dificuldades.",
+        "observations": null
+      },
+      "GET_TO_KNOW_THE_PRODUCT": {
+        "action": "Explicar em até 2 parágrafos de no máximo 150 palavras ao total, o que é o Diagnóstico de Maturidade Digital, para quem ele é indicado e qual tipo de resultado prático ele gera.",
+        "goal": "Fazer o cliente compreender rapidamente o valor do Diagnóstico de Maturidade Digital e iniciar a coleta do contexto mínimo (dor/objetivo), preparando o avanço para a etapa de qualificação.",
+        "customer_intention": "O cliente deseja saber mais sobre um produto oferecido pela Aight.",
+        "observations": null
+      },
+      "GET_TO_KNOW_THE_COMPANY": {
+        "action": "Apresentar a Aight (o que fazemos, como ajudamos PMEs e nossa abordagem consultiva) em até 2 parágrafos de no máximo 150 palavras ao total e conectar diretamente a credibilidade da Aight ao Diagnóstico de Maturidade Digital.",
+        "goal": "Construir confiança inicial e direcionar o cliente para entender o diagnóstico, iniciando a coleta de contexto mínimo (dor/objetivo), preparando o avanço para a etapa de qualificação.",
+        "customer_intention": "O cliente deseja saber mais sobre a empresa Aight.",
+        "observations": null
+      },
+      "WAIT": {
+        "action": "Reconhecer a incerteza do cliente e fazer 1-2 perguntas curtas para avançar (pautas: principais desafios digitais enfrentados atualmente, objetivos desejados, etc.).",
+        "goal": "Recuperar contexto mínimo para continuar a qualificação sem forçar o avanço.",
+        "customer_intention": "O cliente está em um estado indefinido de espera, onde não se sabe muito bem a sua intenção para avançar para o próximo passo.",
+        "observations": null
+      }
+    },
+    "SUBMISSION_OF_PROPOSAL": {
+      "GET_TO_KNOW_ABOUT_THE_PRODUCT_PRICE": {
+        "action": "Responder o tema de preço com transparência, em até 2 parágrafos de no máximo 100 palavras, explicando que o valor definido para o diagnóstico considera o alto nível de complexidade na avaliação de pontos fracos em toda a área do negócio do cliente aplicável à digitalização.",
+        "goal": "Dar conhecimento ao cliente sobre o valor de investimento de forma estratégica, fazendo com que ele veja benefício em obter o DMD ao comparar preço com valor do DMD, mantendo a credibilidade da empresa e encaminhando o cliente para a etapa de proposta (ou para o próximo passo que viabiliza a proposta).",
+        "customer_intention": "O cliente deseja saber sobre o preço do produto que você sugeriu para ele anteriormente.",
+        "observations": null
+      },
+      "GENERATE_PROPOSAL": {
+        "action": "Gerar proposta de compra mais detalhada, em até 5 parágrafos de no máximo 400 palavras, especificando e justificando preço, sinalizando como serão os próximos passos realizados exclusivamente por e-mail (envio de link de pagamento > envio de formulário > envio do DMD (entregável) > comunicação contínua sobre eventuais dúvidas), expectativa do entregável (o que contém no relatório, qual é a estrutura, o que será e o que não será abordado, etc.), e especificação de prazo de até no máximo 1 dia após o envio do formulário do diagnóstico respondido.",
+        "goal": "Formalizar valor e escopo da entrega de forma clara, facilitando a decisão de compra do DMD e esclarecendo dúvidas comuns que surgem sobre as etapas que irão ocorrer após a compra.",
+        "customer_intention": "O cliente deseja receber uma proposta detalhada sobre o que ele irá receber como produto, e como se dará o processo de compra e aquisição.",
+        "observations": null
+      },
+      "WAIT": {
+        "action": "Respeitar o tempo do cliente, mostrando-se solícito e atento a qualquer próxima dúvida ou interação.",
+        "goal": "Manter o relacionamento ativo e remover bloqueios de decisão sem gerar resistência, preservando a chance de conversão futura.",
+        "customer_intention": "O cliente está em um estado indefinido de espera, onde não se sabe muito bem a sua intenção para avançar para o próximo passo.",
+        "observations": null
+      }
+    },
+    "CUSTOMER_WON": {
+      "PURCHASE": {
+        "action": "Parabenizar de forma profissional e agradecer pela confiança que o cliente depositou em nós (Aight). Afirmar que o próximo passo operacional é o envio da proposta comercial e link de pagamento por e-mail, e que assim que o pagamento for confirmado, será enviado o formulário do Diagnóstico para coleta de dados. Finalizar o atendimento agradecendo a confiança mais uma vez.",
+        "goal": "Garantir transição suave para execução do diagnóstico, mantendo confiança e reduzindo risco de desistência pós-decisão.",
+        "customer_intention": "O cliente deseja comprar o produto sugerido para ele.",
+        "observations": null
+      },
+      "FOLLOW_UP_LATER": {
+        "action": "Confirmar, de forma cordial, que o cliente pode adquirir o produto no futuro. Resumir em 1 frase o valor do Diagnóstico de Maturidade Digital e finalizar agradecendo a confiança.",
+        "goal": "Registrar intenção futura de forma objetiva e manter o lead aquecido com baixo atrito.",
+        "customer_intention": "O cliente irá prosseguir com a aquisição do produto em outro momento.",
+        "observations": null
+      }
+    },
+    "CUSTOMER_LOST": {
+      "REJECT": {
+        "action": "Responder com cordialidade e respeito, agradecendo o tempo disponível do cliente. Ao final, deixar portas abertas para retorno.",
+        "goal": "Encerrar sem atrito, preservar relacionamento e capturar um mínimo de motivo para aprendizado e possível reengajamento.",
+        "customer_intention": "O cliente não deseja adquirir o produto.",
+        "observations": null
+      }
+    }
+  }
+}

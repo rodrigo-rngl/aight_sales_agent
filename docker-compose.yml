@@ -1,0 +1,67 @@
+services:
+  postgres:
+    image: postgres:18.3-alpine3.23
+    container_name: aigh_sales_agent_postgres
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB}
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    ports:
+      - "5432:5432"
+    volumes:
+      - pg_data:/var/lib/postgresql/data
+    networks: [backend]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $$POSTGRES_USER -d $$POSTGRES_DB"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+
+  qdrant:
+    build:
+      context: .
+      dockerfile: Dockerfile.qdrant
+    container_name: aigh_sales_agent_qdrant
+    ports:
+      - "6333:6333"
+      - "6334:6334"
+    volumes:
+      - qdrant_data:/qdrant/storage
+    networks: [backend]
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:6333/healthz"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+
+  streamlit:
+    build:
+      context: .
+      dockerfile: Dockerfile.streamlit
+    container_name: aigh_sales_agent_streamlit
+    env_file: [.env]
+    environment:
+      HF_TOKEN: ${HF_TOKEN}
+      HF_HOME: /cache/hf
+      FASTEMBED_CACHE_PATH: /cache/fastembed
+    volumes:
+      - .:/app
+      - model_cache:/cache
+    ports:
+      - "8501:8501"
+      - "5678:5678"
+    networks: [backend]
+    depends_on:
+      postgres:
+        condition: service_healthy
+      qdrant:
+        condition: service_healthy
+
+volumes:
+  pg_data:
+  qdrant_data:
+  model_cache:
+
+networks:
+  backend:
+    driver: bridge
